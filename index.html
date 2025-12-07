@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Calculadora y Visualizador de Volúmenes 3D</title>
+  <link rel="stylesheet" href="css/styles.css">
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+</head>
+<body class="dark-mode"> <header>
+  <img src="img/UtezLogo.png" alt="Logo Principal" class="logo left-logo" id="logo-left">
+
+  <h1> Visualizador y Calculadora de Volúmenes 3D</h1>
+
+  <img src="img/DatidLogo.png" alt="Logo Secundario" class="logo right-logo" id="logo-right">
+</header>
+
+<main>
+  <div class="controls-panel">
+    <h2>Selecciona una Figura</h2>
+    <select id="figure-select">
+      <option value="" disabled selected>Elige una figura...</option>
+      <option value="cubo">Cubo</option>
+      <option value="esfera">Esfera</option>
+      <option value="cilindro">Cilindro</option>
+      <option value="cono">Cono</option>
+      <option value="piramide">Pirámide</option>
+    </select>
+
+    <div id="parameters-container">
+    </div>
+
+    <button id="calculate-button" disabled>Calcular y Visualizar</button>
+
+    <div id="result-container">
+      <h3>Volumen Calculado:</h3>
+      <p id="volume-output">--</p>
+    </div>
+  </div>
+
+  <div id="scene-container">
+    <p>Selecciona una figura y presiona "Calcular" para ver la visualización.</p>
+  </div>
+</main>
+
+<footer>
+  <p>&copy; Visualizador 3D - Andrea - Getsemaní - Evelin</p>
+</footer>
+
+<script src="js/script.js"></script>
+</body>
+</html>
